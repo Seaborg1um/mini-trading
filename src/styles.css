@@ -1,0 +1,52 @@
+:root {
+  --bg: #0f1113;
+  --card: #141618;
+  --muted: #9aa0a6;
+  --accent: #f6b042;
+  --green: #34d399;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #0b0d0f, #0f1113);
+  color: #e6eef3;
+  font-family: Inter, system-ui;
+}
+.app {
+  max-width: 420px;
+  margin: 18px auto;
+  padding: 12px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+.button {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  padding: 8px 12px;
+  color: var(--accent);
+  cursor: pointer;
+  border: 0;
+}
+.small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.address {
+  background: rgba(255, 255, 255, 0.02);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
